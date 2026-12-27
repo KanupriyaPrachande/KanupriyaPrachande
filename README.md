@@ -1,192 +1,273 @@
-<h1 align="center">Hello 👋, I'm Kanupriya Prachande</h1>
+<!-- ============ HEADER ============ -->
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=24&color=F75C7E&center=true&vCenter=true&width=700&lines=Aspiring+Software+Engineer;AI+%2F+ML+Enthusiast;Cloud+%26+DevOps+Explorer;Building+Intelligent+%26+Scalable+Systems" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Kanupriya%20Prachande&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Building%20AI%20that%20people%20can%20trust&descAlignY=58&descSize=18" width="100%" />
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Final-year+CS+student+%40+AISSMS+COE%2C+Pune;I+build+secure%2C+trustworthy+AI+systems;Multi-agent+AI+%7C+Full-stack+%7C+Cybersecurity;Learning+by+building.+Shipping+what+I+learn." alt="Typing SVG" />
+</a>
+
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-ID)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kanupriyaprachande@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0f2027?style=for-the-badge&logo=vercel&logoColor=white)](YOUR-PORTFOLIO-LINK)
+[![Blog](https://img.shields.io/badge/Blog-FF5722?style=for-the-badge&logo=hashnode&logoColor=white)](YOUR-BLOG-LINK)
+
+<img src="https://komarev.com/ghpvc/?username=KanupriyaPrachande&label=Profile%20Views&color=2c5364&style=flat-square" alt="profile views" />
+
+</div>
 
 ---
 
-## 🚀 About Me
+## 👋 About Me
 
-🎓 **Computer Science Student** at SPPU
-🤖 **AI/ML Enthusiast** — currently exploring Machine Learning, Deep Learning & GenAI
-☁️ **Cloud & DevOps Explorer** — building and deploying scalable systems
-🔐 Interested in **Cloud Security & AI-driven Systems**
-🛠️ Aspiring **Software Engineer** — learning to build across the full stack, not just one niche
-🚀 Passionate about creating **real-world, intelligent, and scalable applications**
+<table>
+<tr>
+<td width="58%" valign="top">
 
-> 💡 I believe a great software engineer understands the *whole picture* — from writing clean code, to training models, to deploying them on the cloud. That's the journey I'm on: combining **AI/ML + Software Engineering + Cloud + DevOps** to build things that actually matter.
+I'm a final-year Computer Science student who learns by building and ships what I build.
 
----
+My work sits where **AI meets trust**: agents that respect permissions, systems that explain their decisions, and products that are live and usable, not just demos on localhost. I'm most interested in the part of AI engineering that rarely makes the headlines: security, reliability, and getting the details right.
 
-## 🛠️ Tech Stack
+</td>
+<td width="42%" valign="top">
 
-### 🤖 AI / ML
+**At a glance**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![OpenAI](https://img.shields.io/badge/CrewAI%20%7C%20Ollama-412991?style=for-the-badge&logo=openai&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-3B0764?style=for-the-badge&logo=databricks&logoColor=white)
+| | |
+|---|---|
+| 🎓 **Education** | B.E. Computer Science, AISSMS COE Pune · CGPA 8.97 |
+| 🧭 **Focus** | Multi-agent AI · Full-stack · Cybersecurity |
+| 🛠️ **Core stack** | Python · FastAPI · React · Next.js |
+| 📍 **Based in** | Pune, India |
+| 💼 **Status** | Open to internships & full-time roles, 2027 |
 
-### 💻 Languages
+</td>
+</tr>
+</table>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-004482?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+<br/>
 
-### 🌐 Web Development
+<div align="center">
 
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,100:2c5364&height=2" width="40%" />
 
-### 📱 Mobile Development
+<p>I believe a great software engineer understands the <b>whole picture</b>, from writing clean code, to training models, to deploying them on the cloud.<br/>That's the journey I'm on: combining <b>AI/ML + Software Engineering + Cloud + DevOps</b> to build things that actually matter.</p>
 
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![XML](https://img.shields.io/badge/XML-FF6600?style=for-the-badge&logo=xml&logoColor=white)
+<br/>
 
-### ⚙️ Backend
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=26&duration=3500&pause=2500&color=38BDF8&center=true&vCenter=true&width=700&height=45&lines=Don%27t+be+a+know-it-all%3B;be+a+learn-it-all." alt="Don't be a know-it-all; be a learn-it-all." />
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+<sub><b>— SATYA NADELLA</b></sub>
 
-### 🗄️ Databases & Tools
+<br/>
 
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2c5364,100:0f2027&height=2" width="40%" />
 
-### ☁️ Cloud & DevOps
+</div>
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+<br/>
+
+### ⚙️ How I Build
+
+| Principle | What it means in practice |
+|-----------|---------------------------|
+| 🔒 **Secure by design** | Permissions are enforced in the backend, never left to the model's judgement |
+| 🔍 **Explainable over opaque** | AI suggests, deterministic rules verify, and every decision can be traced |
+| 🚀 **Shipped, not shelved** | Auth, deployment, and real users from day one |
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🎯 TrendCipher — AI-Powered YouTube Trend Analysis (Any Language → Always English)
+### 🏛️ Scheme Sarthi
+**Autonomous multi-agent system that matches citizens to government welfare schemes and drafts their applications.**
 
-**TrendCipher** is an end-to-end AI-powered YouTube video analysis platform. Paste any YouTube URL — in Hindi, Marathi, Korean, Spanish, Turkish, Arabic, or 50+ other languages — and TrendCipher instantly delivers:
+| | |
+|---|---|
+| **Problem** | India has 1,500+ Central and State schemes, scattered across hundreds of sites. Millions of eligible citizens never claim them. |
+| **Solution** | A four-agent pipeline: document intake → semantic matching → eligibility verification → application drafting. |
 
-- 📄 A structured **English summary**
-- 📊 **Engagement metrics** & analytics
-- 💬 **Sentiment breakdown**
-- 📈 **Trend score**
-- 🔑 **Key topic extraction**
+```mermaid
+flowchart LR
+    A["Citizen documents"] --> B["Netra<br/>Gemini Vision intake"]
+    B --> C["Disha<br/>Vector scheme matching"]
+    C --> D["Praman<br/>Rule-based eligibility"]
+    D --> E["Lekhak<br/>Application draft"]
+```
 
-Built using a **multi-agent AI pipeline** with **CrewAI, Ollama (LLaMA 3), BrightData, and Streamlit**.
+**Engineering highlights**
+- **Hybrid matching:** vector similarity ranks relevance, then deterministic rules decide eligibility, so every result is explainable.
+- **Multimodal intake:** Aadhaar, income and caste certificates, and ration cards are parsed into a structured profile with no manual typing.
+- **Real multi-user auth:** Google and email sign-in via Firebase, with a private profile per citizen.
 
-`Python` `CrewAI` `Ollama / LLaMA 3` `BrightData` `Streamlit`
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
----
+[🔗 Live Demo](https://scheme-sarthi.vercel.app) · [💻 Source Code](https://github.com/KanupriyaPrachande/Scheme_Sarthi)
 
-### 🛡️ RoverLog — AI-Powered Portable Log Analysis & Threat Detection Platform
-
-Built for **Smart India Hackathon 2025** | Problem Statement: *Portable Log Analysis Tool for Isolated Networks*
-
-A lightweight, AI-driven platform designed to analyze system logs and detect security threats — even in **air-gapped / isolated network environments** where cloud-based tools can't reach.
-
----
-
-### 📚 Atlas — RAG-Powered Engineering Intelligence Hub for Internal Knowledge Search
-
-A **self-hosted assistant** that ingests technical documentation, source code, and incident reports — then answers natural-language engineering questions with **cited, source-grounded answers**.
-
-`Python` `React` `FastAPI` `LangChain` `ChromaDB` `Ollama`
-
----
-
-### 🌌 NebulaOps — Modern DevOps Infrastructure Monitoring Dashboard
-
-A **cyberpunk-inspired**, real-time DevOps monitoring dashboard built using **React, FastAPI, JWT Authentication, Docker concepts**, and modern cloud deployment practices.
-
-`React` `FastAPI` `JWT` `Docker`
+<br/>
 
 ---
 
-### 🛡️ CyberShield AI — ML-Powered Threat Detection Platform
+### 🔐 MCP Tool Agent
+**A permission-aware AI agent whose access can't be spoofed by the LLM.**
 
-AI-powered cybersecurity platform with **95%+ accuracy** in detecting and predicting security threats, built using machine learning models trained on real-world threat data for improved detection rates.
+| | |
+|---|---|
+| **Problem** | LLM agents with tool access can be prompt-injected into reading or changing data they shouldn't. |
+| **Solution** | The backend, not the model, decides what each role can see and do. |
 
-`Python` `Machine Learning` `Data Analysis` `Feature Engineering`
+```mermaid
+flowchart LR
+    U["User"] --> F["Next.js frontend"]
+    F --> B["FastAPI backend<br/>signed JWT role"]
+    B --> A["LangGraph agent"]
+    A --> M["MCP server over stdio"]
+    M --> D[("SQLite<br/>row filters, column masks,<br/>authorizer")]
+    B -. "SSE" .-> L["Live audit timeline"]
+```
 
----
+**Engineering highlights**
+- **Spoof-proof roles:** the user's role is injected from a signed JWT on the server, so the model can't escalate its own access.
+- **Defense in depth:** row filters, column masks, and a SQLite authorizer across 3 roles (HR, Manager, Intern).
+- **Human in the loop:** write operations need explicit approval, and every action lands in an audit trail.
+- **Hardened and tuned:** validated against prompt-injection attempts, and agent loops cut from **8+ to 1–2 queries** per question.
 
-### 🚦 ChangeGate AI — Intelligent Change Approval System
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-2c5364?style=flat-square)
 
-A **deterministic, rule-based approval system** designed to protect production environments and automate deployment decisions with confidence — built as a containerized, policy-driven DevOps tool.
+[🔗 Live Demo](YOUR-MCP-DEMO-LINK) · [💻 Source Code](YOUR-MCP-REPO-LINK)
 
-`Python` `YAML` `Policy Engine` `CLI`
-
----
-
-## 📊 GitHub Stats & Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=KanupriyaPrachande&show_icons=true&theme=radical&hide_border=true&count_private=true" width="48%"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=KanupriyaPrachande&theme=radical&hide_border=true" width="48%"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KanupriyaPrachande&theme=react-dark&hide_border=true" width="98%"/>
-</p>
-
----
-
-## 💭 Quote That Drives Me
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Mindset-Growth-blueviolet?style=for-the-badge"/>
-</p>
-
-<h2 align="center">"Don't be a know-it-all; be a learn-it-all."</h2>
-<p align="center"><b>— Satya Nadella</b></p>
+<br/>
 
 ---
 
-## ✍️ Explore My Tech Blog
+### 🌍 TrendCipher
+**Multilingual video intelligence: YouTube in 50+ languages, distilled into English insights.**
 
-<p align="center">
-  <a href="https://kanupriya-prachande.blogspot.com/">
-    <img src="https://img.shields.io/badge/🚀%20Read%20My%20Blog-FF6F00?style=for-the-badge&logo=blogger&logoColor=white"/>
-  </a>
-</p>
+| | |
+|---|---|
+| **Problem** | Valuable video content is locked behind language barriers, and raw transcripts don't tell you what matters. |
+| **Solution** | A multi-agent pipeline that translates, summarizes, and analyzes any video into structured insights. |
 
-<p align="center">
-  <b>💡 Insights • Learnings • Tech Journey</b>
-</p>
+```mermaid
+flowchart LR
+    Y["YouTube video"] --> S["Data collection<br/>YouTube API + BrightData"]
+    S --> T["Translation agent"]
+    T --> U["Summarization agent"]
+    U --> V["Analysis agent"]
+    V --> O["Sentiment, topics,<br/>1–10 trend score"]
+```
+
+**Engineering highlights**
+- **Specialized agents:** CrewAI splits translation, summarization, and analysis into separate agents, each with one job.
+- **Structured output:** sentiment, topic extraction, and a 1–10 trend score, rather than a wall of text.
+- **Deployed:** live on Streamlit Cloud.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![CrewAI](https://img.shields.io/badge/CrewAI-FF5A50?style=flat-square)
+![LLaMA 3](https://img.shields.io/badge/LLaMA_3-0467DF?style=flat-square&logo=meta&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+[🔗 Live Demo](YOUR-TRENDCIPHER-DEMO-LINK) · [💻 Source Code](YOUR-TRENDCIPHER-REPO-LINK)
+
+<br/>
 
 ---
 
-## 📫 Let's Connect
+### 💸 BillBuddy
+**ADD ONE LINE: what BillBuddy does and who it helps.**
 
-<p align="center">
-  📍 <b>Pune, India</b>
-</p>
+| | |
+|---|---|
+| **Problem** | ADD the problem it solves. |
+| **Solution** | ADD your approach in one line. |
 
-<p align="center">
-  <a href="mailto:kanupriyaprachande@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/kanupriya-prachande-980b4b2b5">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</p>
+```mermaid
+flowchart LR
+    A["Input"] --> B["ADD component"]
+    B --> C["ADD component"]
+    C --> D["Output"]
+```
+
+**Engineering highlights**
+- ADD a key technical decision or feature
+- ADD a result, metric, or something you're proud of
+
+![ADD](https://img.shields.io/badge/ADD-YOUR_STACK-2c5364?style=flat-square)
+
+[🔗 Live Demo](YOUR-BILLBUDDY-DEMO-LINK) · [💻 Source Code](YOUR-BILLBUDDY-REPO-LINK)
 
 ---
 
-<h3 align="center">🌱 Not staying in one lane — learning, breaking, fixing, and building my way into software engineering. 🌱</h3>
+## 🛠️ Tech Arsenal
+
+<div align="center">
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=python,cpp,js,html,css&theme=dark" />
+
+**Frameworks & Libraries**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,fastapi,tailwind,tensorflow,sklearn&theme=dark" />
+
+**Databases**
+
+<img src="https://skillicons.dev/icons?i=postgres,firebase,sqlite,elasticsearch&theme=dark" />
+
+**DevOps & Tools**
+
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,githubactions,git,vercel&theme=dark" />
+
+</div>
+
+<details>
+<summary><b>🧠 AI / ML specialties (click to expand)</b></summary>
+<br/>
+
+![Multi-Agent Systems](https://img.shields.io/badge/Multi--Agent_Systems-CrewAI_|_LangGraph_|_Google_ADK-0f2027?style=flat-square)
+![LLMs](https://img.shields.io/badge/LLMs-Gemini_|_LLaMA_3-203a43?style=flat-square)
+![MCP](https://img.shields.io/badge/Model_Context_Protocol-MCP-2c5364?style=flat-square)
+![Vector Search](https://img.shields.io/badge/Vector_Search-Qdrant-38BDF8?style=flat-square)
+![NLP](https://img.shields.io/badge/NLP-Deep_Learning-0A66C2?style=flat-square)
+
+</details>
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=KanupriyaPrachande&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KanupriyaPrachande&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+
+<img src="https://streak-stats.demolab.com?user=KanupriyaPrachande&theme=tokyonight&hide_border=true&background=0d1117" />
+
+</div>
+
+---
+
+## 🎯 Currently
+
+- 🔭 Building multi-agent AI systems that are secure and explainable
+- 🌱 Exploring ML for cybersecurity and trustworthy AI
+- 💼 Open to **internships & full-time roles (2027)**: software engineering, AI/ML, security
+- 📫 Reach me at **kanupriyaprachande@gmail.com**
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" />
+
+</div>
